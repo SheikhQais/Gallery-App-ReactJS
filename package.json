@@ -1,8 +1,22 @@
 {
-  "name": "vite-project",
+  "name": "gallery-app-reactjs",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "description": "A React image gallery app built with Vite that fetches photos from the Picsum Photos API and supports pagination.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SheikhQais/Gallery-App-ReactJS.git"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "gallery",
+    "axios",
+    "picsum",
+    "image-gallery"
+  ],
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

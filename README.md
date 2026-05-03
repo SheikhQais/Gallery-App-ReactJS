@@ -1,16 +1,54 @@
-# React + Vite
+# Gallery App ReactJS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight React image gallery built with Vite that fetches photos from the Picsum Photos API and displays them in a simple paginated grid.
 
-Currently, two official plugins are available:
+## Demo
+- Fetches image data from `https://picsum.photos/v2/list`
+- Displays each photo with the author name
+- Opens the original image in a new tab when clicked
+- Supports pagination with Prev / Next controls
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- React + Vite setup
+- Axios API requests
+- Client-side pagination
+- Image card layout with author attribution
+- Clean development scripts and build pipeline
 
-## React Compiler
+## Installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+```
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run dev
+```
+
+Then open the local Vite server URL shown in your terminal.
+
+## Build for production
+
+```bash
+npm run build
+```
+
+## Project structure
+
+- `src/App.jsx` — main gallery and pagination logic
+- `src/components/Cards.jsx` — image card component
+- `src/main.jsx` — React entry point
+- `src/App.css` — application styling
+- `public/` — static assets and favicon
+- `index.html` — application shell and document metadata
+
+## Notes
+
+- The app uses the Picsum Photos public API for sample images.
+- You can extend this project with search, filters, lazy loading, or custom styling.
+
+## License
+
+This project is licensed under the MIT License.
